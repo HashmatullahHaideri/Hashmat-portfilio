@@ -567,3 +567,7 @@ html.light .status.in-progress { color: #b45309; }
 }
 
 .footer-links { display: flex; gap: 8px; }
+.thumb-ui { background: #0d2a52; }
+.thumb-ui img { object-fit: contain; object-position: center; padding: 10px; }
+.project .pf-features { margin-top: 4px; }
+.pf-features strong { color: var(--text); font-weight: 600; }
