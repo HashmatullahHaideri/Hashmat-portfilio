@@ -34,9 +34,19 @@
     navLinks.classList.toggle("open", open);
     menuBtn.classList.toggle("open", open);
     menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   };
   menuBtn.addEventListener("click", () => setMenu(!navLinks.classList.contains("open")));
   $$("a", navLinks).forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && navLinks.classList.contains("open")) {
+      setMenu(false);
+      menuBtn.focus();
+    }
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 860) setMenu(false);
+  });
 
   /* ---------- Active nav link on scroll ---------- */
   const linkMap = new Map($$("a[href^='#']", navLinks).map((a) => [a.getAttribute("href").slice(1), a]));

@@ -549,15 +549,57 @@ html.light .status.in-progress { color: #b45309; }
   .pf-visit { opacity: 1; transform: none; }
 }
 @media (max-width: 640px) {
+  html { scroll-padding-top: 72px; }
+  .container { padding-left: 16px; padding-right: 16px; }
+  .nav-inner { height: 64px; gap: 12px; }
+  .nav-links { top: 64px; max-height: calc(100dvh - 64px); overflow-y: auto; padding-left: 16px; padding-right: 16px; }
+  .logo { font-size: 1rem; }
+  .logo-mark { width: 34px; height: 34px; }
+  .icon-btn { width: 44px; height: 44px; }
   .section { padding: 80px 0; }
   .cards-grid, .process, .skills-grid, .projects-grid, .facts { grid-template-columns: 1fr; }
-  .hero { padding-top: 110px; }
+  .hero { min-height: auto; padding: 104px 0 72px; }
+  .hero-grid { gap: 36px; }
+  .hero-big { font-size: clamp(2.55rem, 14vw, 3.7rem); margin-bottom: 22px; }
+  .hero-lead { font-size: 1rem; }
   .stat-cards { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .sc-num, .sc-plus { font-size: 1.5rem; }
   .stat-card { padding: 12px 10px; } .sc-unit { display: block; width: 100%; margin: 4px 0 0; } .sc-top { flex-wrap: wrap; } .deco { display: none; } .profile-card { width: 100%; } .btn-pill { padding: 13px 20px; }
+  .pc-photo { height: min(90vw, 340px); }
+  .card, .step, .skill-group { padding: 20px; }
+  .section-head { margin-bottom: 36px; }
+  .filters { gap: 6px; margin-bottom: 24px; }
+  .filter { padding: 8px 14px; font-size: 0.82rem; }
+  .project-featured { padding: 12px; }
+  .pf-body, .pf-reverse .pf-body { padding: 10px 4px 6px; }
+  .pf-body h3 { font-size: 1.25rem; }
+  .pf-play { width: 58px; height: 58px; }
+  .pf-play svg { width: 24px; height: 24px; }
+  .pf-browser { padding: 8px; gap: 5px; }
+  .pf-browser span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pf-vertical .pf-media { max-width: min(300px, 100%); }
   .contact-card { padding: 26px 20px; }
+  .contact-link { align-items: flex-start; padding: 13px; }
+  .contact-link span { min-width: 0; overflow-wrap: anywhere; }
+  .footer-inner { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .fab-stack { right: 14px; bottom: 14px; gap: 8px; }
+  .fab { width: 46px; height: 46px; }
   .cta-strip { flex-direction: column; align-items: flex-start; }
   .scroll-hint { display: none; }
+}
+
+@media (max-width: 390px) {
+  .hero-pills li { font-size: 0.8rem; padding: 6px 12px; }
+  .stat-cards { grid-template-columns: 1fr; }
+  .stat-card { padding: 14px; }
+  .sc-unit { display: inline; width: auto; margin: 0 0 0 6px; }
+  .sc-top { flex-wrap: nowrap; }
+  .hero-ctas { display: grid; grid-template-columns: 1fr; }
+  .hero-ctas .btn { width: 100%; }
+  .project-top { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .timeline { padding-left: 28px; }
+  .tl-dot { left: -28px; }
+  .philosophy { padding: 18px; font-size: 1.02rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
